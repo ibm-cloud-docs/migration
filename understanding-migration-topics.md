@@ -2,7 +2,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-14"
 
 keywords: migration topics, migration options, classic to vpc, clusters migration, data services migration, hpcs to key protect, key protect dedicated, servers migration, migration hub
 
@@ -37,6 +37,7 @@ This section displays each migration category with its migration type and a brie
 | Clusters | Classic to VPC | Move container workloads from classic infrastructure to VPC to improve scalability, security, and network control. | [Migrating classic clusters to VPC clusters](/docs/containers?topic=containers-vpc-migrate-overview) |
 | Compute servers | Classic to VPC | Transition virtual or bare metal servers from classic infrastructure to VPC for better performance, isolation, and cost transparency. | [Migrate to VPC](/docs/classic-to-vpc) |
 | Data services | Classic to VPC | Modernize your database services on VPC infrastructure built for better performance, scale, and security. | [Overview of Gen 1 (Classic) and Gen 2 (VPC)](/docs/cloud-databases-gen2?topic=cloud-databases-gen2-overview-gen1-gen2) |
+| Key Protect | Security services | Move your workloads and keys from Hyper Protect Crypto Services (HPCS) to Key Protect Dedicated. | [Migrating from Hyper Protect Crypto Services (HPCS) to Key Protect Dedicated](/docs/key-protect?topic=key-protect-migrate-st) |
 {: caption="Migration topics available in Migration Hub" caption-side="bottom"}
 
 ## Assets

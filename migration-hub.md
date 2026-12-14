@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-14"
 
 keywords: ibm cloud migration, migration hub, cloud migration platform, migration topics, classic to vpc, ibm cloud ecosystem
 
@@ -33,8 +33,8 @@ Use {{site.data.keyword.mh_short}} to manage migrations within the {{site.data.k
 
 {{site.data.keyword.mh_short}} delivers the following features designed to achieve strategic migration objectives:
 
-- **Resource discovery**: Displays all resources eligible for migration, accelerating product modernization by reducing time for product-to-product migrations
-- **Migration status tracking**: Shows real-time progress through Resource Controller attributes, improving migration success rates and minimizing service disruption
-- **Service-specific wizards**: Launches dedicated migration tools for each service type, ensuring consistent migration experiences and increasing successful completion rates
-- **Generic framework**: Provides reusable content templates for service teams, driving product adoption of modern {{site.data.keyword.cloud_notm}} services
-- **Customer self-service**: Enables independent workload assessment and migration execution, reducing customer churn by simplifying migration complexity
+- **Resource discovery**: Displays all resources eligible for migration, accelerating product modernization by reducing time for product-to-product migrations.
+- **Migration status tracking**: Shows real-time progress through Resource Controller attributes, improving migration success rates and minimizing service disruption.
+- **Service-specific wizards**: Launches dedicated migration tools for each service type, ensuring consistent migration experiences and increasing successful completion rates.
+- **Generic framework**: Provides reusable content templates for service teams, driving product adoption of modern {{site.data.keyword.cloud_notm}} services.
+- **Customer self-service**: Enables independent workload assessment and migration execution, reducing customer churn by simplifying migration complexity.

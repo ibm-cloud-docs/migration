@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-14"
 
 keywords: migration hub faq, ibm cloud migration questions, migration eligibility, migration types, classic to vpc, cloud foundry migration, migration planning, migration costs
 
@@ -149,6 +149,7 @@ When a migration topic has a specific end date, resources that are not migrated 
 - **Clusters (Classic to VPC)**: Move container workloads from classic infrastructure to VPC.
 - **Compute servers (Classic to VPC)**: Transition virtual or bare metal servers from classic infrastructure to VPC.
 - **Data services (Classic to VPC)**: Modernize database services on VPC infrastructure.
+- **Key Protect (Security services)**: Move your workloads and keys from Hyper Protect Crypto Services (HPCS) to Key Protect Dedicated.
 
 New migration topics are added as {{site.data.keyword.cloud_notm}} services evolve. For the full list of supported migration options, see [Understanding migration topics](/docs/migration?topic=migration-understanding-migration-topics).
 
