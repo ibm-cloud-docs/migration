@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-14"
 
 keywords: ibm cloud migration support, migration hub help, ibm cloud support resources, migration contact, migration office hours
 
@@ -34,9 +34,9 @@ If self-help resources do not resolve your issue, click **I still need help** to
 
 The support case form is limited to the {{site.data.keyword.mh_short}} topic only. The case form pre-fills with the following suggested content:
 
-- **Topic**: {{site.data.keyword.mh_short}}
-- **Subject**: Problem or question with a {{site.data.keyword.mh_short}} topic (for example, Containers)
-- **Description**: Contextual prompts that ask about the resources you were trying to migrate, the instructions or migration process you were using, and the problem or question you have.
+- **Topic**: IBM Cloud Console
+- **Subject**: The context of the help that you need for the corresponding migration topic. For example, `{{site.data.keyword.mh_short}} help needed - Compute servers`.
+- **Description**: A template that includes the URL, topic ID, and bundle ID of the {{site.data.keyword.mh_short}} page that you were on. It also includes prompts for you to describe the issue, explain what you expected to happen and what happened instead, identify your browser, list the steps to reproduce the issue, and add any additional information, such as code or notes.
 
 You can also provide any evidence of issues through **attachments** and add additional email IDs to receive any notifications regarding the support case.
 
