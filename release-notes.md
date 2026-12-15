@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-14"
 
 keywords: ibm cloud migration release notes, migration hub updates, migration hub new features, cloud migration changes
 
@@ -19,6 +19,13 @@ content-type: release-note
 
 Stay up-to-date with the latest IBM Cloud {{site.data.keyword.mh_short}} updates, new features, and changes to plan and manage your cloud migrations effectively.
 {: shortdesc}
+
+## December 2026
+{: #migration-dec2026}
+{: release-note}
+
+{{site.data.keyword.mh_short}} now supports {{site.data.keyword.keymanagementserviceshort}}
+:   {{site.data.keyword.mh_short}} is enhanced to help you migrate from Hyper Protect Crypto Services (HPCS) to {{site.data.keyword.keymanagementserviceshort}} Dedicated. The migration starts with an assessment that identifies and classifies your HPCS usage across accounts. You then migrate by feature, including customer root keys, Kubernetes and OpenShift persistent volume claims (PVCs), standard keys, KMIP for VMware, PKCS #11 (GREP11), Unified Key Orchestrator (UKO), Terraform, CLI provisioning, and secure import, and confirm the results with post-migration validation. To view this migration in the {{site.data.keyword.mh_short}} UI, see [Key Protect](/migration/hpcs-to-kpd/get-started). For more information, see [Migrating from Hyper Protect Crypto Services (HPCS) to Key Protect Dedicated](/docs/key-protect?topic=key-protect-migrate-st).
 
 ## October 2026
 {: #migration-oct2026}
